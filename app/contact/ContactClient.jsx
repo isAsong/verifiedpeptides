@@ -177,7 +177,7 @@ export default function ContactClient() {
                 </svg>
                 <div>
                   <p className="font-medium text-gray-800">Email</p>
-                    support@verifiedpeptides.tech
+                    ababy1blue@gmail.com
                 
                 </div>
               </div>
