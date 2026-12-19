@@ -17,7 +17,7 @@ Tirzepatide is an investigational metabolic agent that activates two incretin ho
 
 Tirzepatide is a synthetic 39-amino-acid peptide engineered to mimic the natural incretin hormones GIP and GLP-1, which are secreted by the intestinal tract in response to nutrient intake. Both hormones enhance insulin secretion from pancreatic beta cells in a glucose-dependent manner, but they also influence appetite, gastric emptying, and lipid metabolism through distinct receptor pathways.
 
-Unlike earlier incretin-based therapies that targeted only one receptor, tirzepatide was designed to engage both GIP and GLP-1 receptors with balanced potency. This design principle鈥攔eceptor co-activation鈥攂ecame a central theme in peptide engineering research.
+Unlike earlier incretin-based therapies that targeted only one receptor, tirzepatide was designed to engage both GIP and GLP-1 receptors with balanced potency. This design principle—eceptor co-activation—ecame a central theme in peptide engineering research.
 
 ## Molecular Design Principles
 

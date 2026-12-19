@@ -15,7 +15,7 @@ Solid-phase peptide synthesis (SPPS) is the standard technique for constructing 
 
 ## The Core Principle
 
-In SPPS, the peptide chain is assembled in the C-to-N direction鈥攐pposite to how ribosomes build proteins. The C-terminal amino acid is attached to a resin bead, and each subsequent amino acid is added to the free N-terminus of the anchored chain. Because the peptide remains bound to the resin, excess reagents and byproducts are removed by simple washing, and each cycle completes before the next begins.
+In SPPS, the peptide chain is assembled in the C-to-N direction—pposite to how ribosomes build proteins. The C-terminal amino acid is attached to a resin bead, and each subsequent amino acid is added to the free N-terminus of the anchored chain. Because the peptide remains bound to the resin, excess reagents and byproducts are removed by simple washing, and each cycle completes before the next begins.
 
 ### Resin Supports
 
@@ -35,10 +35,10 @@ Each amino acid addition follows a repeating sequence of four operations:
 
 1. **Deprotection**: The Fmoc group is removed with a base such as piperidine, exposing the free N-terminus.
 2. **Washing**: Residual piperidine is rinsed away.
-3. **Coupling**: The next protected amino acid is activated鈥攖ypically as an active ester with reagents such as HBTU or HATU鈥攁nd coupled to the free amine.
+3. **Coupling**: The next protected amino acid is activated—ypically as an active ester with reagents such as HBTU or HATU—nd coupled to the free amine.
 4. **Washing and capping**: Residual activated reagent is washed out; unreacted sites are capped to prevent deletion sequences.
 
-The cycle repeats until the chain is complete, typically 10鈥?0 residues for research peptides.
+The cycle repeats until the chain is complete, typically 10—?0 residues for research peptides.
 
 ## Why SPPS Dominates Peptide Research
 
@@ -48,7 +48,7 @@ The cycle repeats until the chain is complete, typically 10鈥?0 residues for re
 
 ## Handling Longer Chains
 
-As chains grow beyond roughly 40鈥?0 residues, cumulative yields decline because each coupling is imperfect. Research strategies for longer peptides include:
+As chains grow beyond roughly 40—?0 residues, cumulative yields decline because each coupling is imperfect. Research strategies for longer peptides include:
 
 - **Fragment condensation**: Synthesizing two or more segments separately, purifying them, and coupling the fragments in solution.
 - **Native chemical ligation**: Chemoselective ligation of unprotected peptide segments via a thioester and N-terminal cysteine.

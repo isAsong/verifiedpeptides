@@ -11,13 +11,13 @@ excerpt: 'Peptide conformation analysis combines spectroscopic and computational
 
 # Peptide Conformation Analysis
 
-Unlike folded proteins, most research peptides are short and conformationally flexible鈥攖heir structure is a dynamic ensemble rather than a single fixed shape. Conformation analysis determines which structures a peptide populates, in what proportions, and how those structures change with environment. The field relies on a layered toolkit of spectroscopic and computational methods.
+Unlike folded proteins, most research peptides are short and conformationally flexible—heir structure is a dynamic ensemble rather than a single fixed shape. Conformation analysis determines which structures a peptide populates, in what proportions, and how those structures change with environment. The field relies on a layered toolkit of spectroscopic and computational methods.
 
 ## Why Conformation Matters
 
 A peptide's biological activity often depends on a conformation that presents key residues in the right geometry. Conformational analysis therefore underpins three research questions:
 
-- **Structure鈥揳ctivity mapping**: Which conformation corresponds to activity?
+- **Structure—揳ctivity mapping**: Which conformation corresponds to activity?
 - **Environment response**: How do membrane, aqueous, and bound states differ?
 - **Design feedback**: Do sequence modifications shift the conformational ensemble as intended?
 
@@ -25,7 +25,7 @@ A peptide's biological activity often depends on a conformation that presents ke
 
 ### Circular Dichroism
 
-Circular dichroism (CD) measures differential absorption of left- and right-handed circularly polarized light by chiral chromophores鈥攖he peptide bond amide and aromatic side chains. Far-UV CD (190鈥?50 nm) reports backbone secondary structure: alpha-helix, beta-sheet, polyproline, and random coil each have characteristic spectra. Near-UV CD reports packed aromatic environments, sensitive to tertiary organization.
+Circular dichroism (CD) measures differential absorption of left- and right-handed circularly polarized light by chiral chromophores—he peptide bond amide and aromatic side chains. Far-UV CD (190—?50 nm) reports backbone secondary structure: alpha-helix, beta-sheet, polyproline, and random coil each have characteristic spectra. Near-UV CD reports packed aromatic environments, sensitive to tertiary organization.
 
 CD strengths are speed and low sample consumption; a full spectrum takes minutes on microgram quantities. Its limitation is that it reports population-weighted averages, so a mixture of conformations blurs into a composite spectrum.
 
@@ -49,7 +49,7 @@ Intrinsic tryptophan fluorescence reports local hydrophobicity; FRET between lab
 When peptides bind targets or membranes, solution methods must be complemented:
 
 - **X-ray crystallography**: Atomic detail of the bound conformation, when crystals can be grown.
-- **Cryo-EM**: For larger assemblies鈥攑eptides bound to nanodiscs, vesicles, or protein complexes.
+- **Cryo-EM**: For larger assemblies—eptides bound to nanodiscs, vesicles, or protein complexes.
 - **Solid-state NMR**: For membrane-embedded peptides that resist solution analysis.
 - **HDX-MS**: Hydrogen-deuterium exchange mass spectrometry maps protected regions upon binding.
 
@@ -72,4 +72,4 @@ A typical characterization proceeds from low-resolution to high-resolution:
 
 ## Conclusion
 
-Peptide conformation analysis is a layered science: fast spectroscopy screens, NMR resolves, bound-state methods capture functionally relevant states, and simulation stitches them into an ensemble. The discipline's value is that structure is never a single answer but a distribution鈥攁nd modern methods quantify that distribution rather than approximate it.
+Peptide conformation analysis is a layered science: fast spectroscopy screens, NMR resolves, bound-state methods capture functionally relevant states, and simulation stitches them into an ensemble. The discipline's value is that structure is never a single answer but a distribution—nd modern methods quantify that distribution rather than approximate it.
