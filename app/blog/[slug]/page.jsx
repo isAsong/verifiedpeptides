@@ -67,7 +67,7 @@ export default async function ArticleDetailPage({ params }) {
               alt={post.title}
               fill
               sizes="(max-width: 768px) 100vw, 768px"
-              className="object-contain"
+              className="object-cover"
               priority
             />
           </div>
