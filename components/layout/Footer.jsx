@@ -38,7 +38,7 @@ export default function Footer() {
                 </span>
                 <div>
                   <p className="font-semibold text-slate-900">Contact</p>
-                  <a href="mailto:support@verifiedpeptides.vip" className="hover:text-blue-600 transition-colors">
+                  <a href="mailto:support@verifiedpeptides.tech" className="hover:text-blue-600 transition-colors">
                     ababy1blue@gmail.com
                   </a>
                 </div>
@@ -74,7 +74,7 @@ export default function Footer() {
             <p className="text-sm text-slate-600 leading-relaxed">
               Contact our team for investor relations and corporate information.
             </p>
-            <a href="mailto:support@verifiedpeptides.vip" className="mt-4 inline-flex text-sm font-medium text-blue-600 hover:text-blue-700 transition-colors">
+            <a href="mailto:support@verifiedpeptides.tech" className="mt-4 inline-flex text-sm font-medium text-blue-600 hover:text-blue-700 transition-colors">
               ababy1blue@gmail.com
             </a>
           </div>
