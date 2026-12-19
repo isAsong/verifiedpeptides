@@ -3,7 +3,7 @@ title: 'Peptide Molecular Biology: Definitions, Classifications, and Cellular Fu
 slug: 'What-is-a-peptide'
 category: 'Molecular Biology'
 tags: ['Peptide Science', 'Cell Biology', 'Molecular Biology', 'Peptide Applications']
-publishedAt: '2026-08-06'
+publishedAt: '2026-01-06'
 author: 'Dr. Elena'
 image: '/images/blog/peptide-science.png'
 excerpt: 'Peptides are highly bioactive substances situated between amino acids and proteins. This article provides a systematic molecular biology overview of their chemical nature, peptide bond structure, classification criteria (oligopeptides vs. polypeptides), and core roles in cellular signaling.'

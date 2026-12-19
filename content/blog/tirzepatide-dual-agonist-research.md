@@ -3,7 +3,7 @@ title: 'Tirzepatide Research: A Dual GIP and GLP-1 Receptor Agonist in Metabolic
 slug: 'tirzepatide-dual-agonist-research'
 category: 'Research'
 tags: ['Tirzepatide', 'GIP', 'GLP-1', 'Dual Agonist', 'Metabolic Research']
-publishedAt: '2026-08-15'
+publishedAt: '2026-06-15'
 author: 'Dr. Elena'
 image: '/images/blog/new1.jpg'
 excerpt: 'Tirzepatide is a dual GIP and GLP-1 receptor agonist studied in metabolic research, offering insights into incretin biology, receptor cross-talk, and glucose regulation.'

@@ -3,7 +3,7 @@ title: 'Solid-Phase Peptide Synthesis: Methodology and Research Applications'
 slug: 'solid-phase-peptide-synthesis-methodology'
 category: 'Science'
 tags: ['Peptide Synthesis', 'SPPS', 'Methodology', 'Research Chemistry']
-publishedAt: '2026-08-18'
+publishedAt: '2026-07-18'
 author: 'Dr. Elena'
 image: '/images/blog/new2.jpg'
 excerpt: 'Solid-phase peptide synthesis is the dominant laboratory method for producing research peptides, enabling stepwise chain assembly from the C-terminus to the N-terminus.'

@@ -4,7 +4,7 @@ title: 'Peptide Crafters: Exploring Peptide Synthesis, Research, and Molecular S
 slug: 'Peptide-Crafters'
 category: 'Peptide-Crafters'
 tags: ['Peptide Crafters', 'Peptide Synthesis', 'Research Peptides', 'Molecular Biology']
-publishedAt: '2026-08-10'
+publishedAt: '2026-02-10'
 author: 'Dr. Elena'
 image: '/images/blog/Peptide-Crafters.png'
 excerpt: 'Peptide crafters play an important role in the development of research peptides through peptide synthesis, purification, characterization, and quality control. This article explores the science behind peptide crafters and their contribution to modern molecular biology and peptide research.'

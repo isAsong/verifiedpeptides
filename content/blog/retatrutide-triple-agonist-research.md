@@ -3,7 +3,7 @@ title: 'Retatrutide Research: Investigating Triple Hormone Receptor Activation'
 slug: 'retatrutide-triple-agonist-research'
 category: 'Research'
 tags: ['Retatrutide', 'GLP-1', 'GIP', 'Glucagon', 'Metabolic Research']
-publishedAt: '2026-08-10'
+publishedAt: '2026-04-10'
 author: 'Dr. Elena'
 image: '/images/blog/retatrutide-research.jpg'
 excerpt: 'Retatrutide is an investigational 39-amino-acid triple receptor agonist studied for its interaction with GLP-1, GIP, and glucagon pathways in advanced metabolic research.'
